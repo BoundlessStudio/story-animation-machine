@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f3" />
+    <meta
+      name="description"
+      content="One main character reference per cast member, with front and back views organized by story."
+    />
+    <title>Character Atlas · Story library</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="atlas.css" />
+    <script src="catalog.js" defer></script>
+    <script src="atlas.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="#/" aria-label="Character Atlas home"
+          ><img src="mark.svg" width="38" height="38" alt="" /><span
+            >Character Atlas</span
+          ></a
+        >
+        <nav aria-label="Main">
+          <a id="nav-library" href="#/">Story library</a
+          ><a id="nav-index" href="#/characters">Character index</a>
+        </nav>
+        <button
+          id="open-search"
+          class="search-trigger"
+          aria-label="Search the atlas"
+        >
+          <i data-icon="search"></i><span>Search atlas</span><kbd>/</kbd>
+        </button>
+      </div>
+    </header>
+    <main id="content" class="wrap" tabindex="-1"></main>
+    <footer class="wrap">
+      <span>Character Atlas</span><span id="footer-count"></span>
+    </footer>
+    <dialog id="search-dialog" aria-labelledby="search-title">
+      <div class="dialog-head">
+        <h2 id="search-title">Search atlas</h2>
+        <button class="icon-button" aria-label="Close search" data-dismiss>
+          <i data-icon="x"></i>
+        </button>
+      </div>
+      <div class="search-input">
+        <i data-icon="search"></i
+        ><input
+          id="query"
+          type="search"
+          placeholder="Story or character"
+          autocomplete="off"
+          aria-label="Search by story or character"
+        />
+      </div>
+      <div id="search-results" aria-live="polite"></div>
+    </dialog>
+  </body>
+</html>
